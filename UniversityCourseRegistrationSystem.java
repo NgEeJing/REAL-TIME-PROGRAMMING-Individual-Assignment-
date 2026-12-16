@@ -5,11 +5,11 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.concurrent.CopyOnWriteArrayList;
 
-public class UniversityRegistrationSystem {
+public class UniversityCourseRegistrationSystem {
 
     public static void main(String[] args) {
         System.out.println("=================================================================");
-        System.out.println("   UNIVERSITY COURSE REGISTRATION SYSTEM (CONCURRENT EDITION)    ");
+        System.out.println("   UNIVERSITY COURSE REGISTRATION SYSTEM   ");
         System.out.println("=================================================================\n");
 
         // Sample course catalog used across tasks
@@ -17,10 +17,8 @@ public class UniversityRegistrationSystem {
             "STIWK3014", "STIW3054", "STIJ3074", "STID3024", "STIA2024"
         };
 
-        // =================================================================
+    
         // TASK 1: Concurrent List (CopyOnWriteArrayList)
-        // Methods: add(), size(), contains(), get()
-        // =================================================================
         System.out.println("--- TASK 1: Concurrent List (CopyOnWriteArrayList) ---");
         CopyOnWriteArrayList<String> registrationList = new CopyOnWriteArrayList<>();
 
@@ -45,10 +43,7 @@ public class UniversityRegistrationSystem {
         System.out.println();
 
 
-        // =================================================================
         // TASK 2: Concurrent Set (ConcurrentHashMap.newKeySet())
-        // Methods: add(), contains(), remove(), size()
-        // =================================================================
         System.out.println("--- TASK 2: Concurrent Set ---");
         Set<String> uniqueCourseCodes = ConcurrentHashMap.newKeySet();
 
@@ -77,10 +72,7 @@ public class UniversityRegistrationSystem {
         System.out.println();
 
 
-        // =================================================================
         // TASK 3: Concurrent Map (ConcurrentHashMap)
-        // Methods: put(), get(), replace(), containsKey(), remove()
-        // =================================================================
         System.out.println("--- TASK 3: Concurrent Map (ConcurrentHashMap) ---");
         ConcurrentHashMap<String, String> studentRegistrations = new ConcurrentHashMap<>();
 
@@ -124,10 +116,7 @@ public class UniversityRegistrationSystem {
         System.out.println("\n");
 
 
-        // =================================================================
         // TASK 4: Concurrent Queue (ConcurrentLinkedQueue)
-        // Methods: offer(), peek(), poll(), isEmpty()
-        // =================================================================
         System.out.println("--- TASK 4: Concurrent Queue (ConcurrentLinkedQueue) ---");
         ConcurrentLinkedQueue<String> requestQueue = new ConcurrentLinkedQueue<>();
 
@@ -151,10 +140,7 @@ public class UniversityRegistrationSystem {
         System.out.println();
 
 
-        // =================================================================
-        // TASK 5: Parallel Stream Analysis
-        // Methods: parallelStream(), forEach(), filter(), count()
-        // =================================================================
+        // TASK 5: Parallel Stream Analysis  
         System.out.println("--- TASK 5: Parallel Stream Analysis ---");
 
         // Map to safely store course enrollment counts computed in parallel
